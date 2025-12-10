@@ -1,0 +1,294 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans";
+    font-size: 18px;
+    color: var(--color-text)
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+}
+
+.main__inner{
+    width: 1150px;
+    margin: 24px 0 64px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 24px;
+}
+
+.banner{
+    position: relative;
+}
+
+.banner__inner{
+    background: var(--gradient-banner-bg);
+    position: relative;
+    border-radius: 16px;
+    padding-top: 34px;
+    padding-bottom: 31px;
+    margin-bottom: 29px;
+}
+
+.banner__title-wrapper{
+    position: relative;
+    overflow: hidden;
+    padding: 5px 0 5px 84px;
+    width: 585px;
+    
+}
+
+.banner__title-bg{
+    position: absolute;
+    display: block;
+    top: 0;
+    left: -40px;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    background: var(--gradient-banner-title);
+    transform: skewX(-25deg);
+    z-index: 0;
+}
+
+.banner__title{
+    position: relative;
+    z-index: 20;
+}
+
+.banner__content{
+    margin-top: 21px;
+    padding-left: 73px;
+    padding-right: 7px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.banner__content-item{
+    position: relative;
+}
+
+.discount{
+    width: 322px;
+}
+
+.discount__title{
+    position: relative;
+    font-family: "Montserrat Black";
+    font-size: 98px;
+    color: var(--color-discount-title);
+    top: 17px;
+    z-index: 10;
+}
+
+.discount__subtitle{
+    position: relative;
+    font-family: "Montserrat Bold";
+    font-size: 12px;
+    color: var(--color-discount-title);
+    z-index: 10;
+}
+
+.discount__description{
+    width: 222px;
+    margin-top: 11px;
+    font-family: "Montserrat ExtraBold";
+    font-size: 16px;
+    color: var(--color-discount-text);
+}
+
+.discount__span{
+    background-color: var(--color-secondary);
+    border-radius: 56px;
+    padding: 4px 16px;
+    font-family: "Montserrat Black";
+    font-size: 12px;
+    color: var(--color-discount-title);
+}
+
+.discount--shifted{
+    position: relative;
+    left: -23px;
+}
+
+.discount--percent{
+    font-size: 66px;
+}
+
+.discount__img{
+    position: absolute;
+    top: -4px;
+    z-index: 5;
+}
+
+.img-1{
+    right: 25px;
+}
+.img-2{
+    right: 13px;
+}
+
+.banner__img{
+    background: no-repeat url("../images/image3.png");
+    background-size: contain;
+    width:421px;
+    height: 163.69px;
+}
+
+.img-3{
+    position: relative;
+    top:5px
+}
+
+.banner__shadow{
+    position: absolute;
+    bottom: 0px;
+    width: 100%;
+    height: 58px;
+    background: var(--gradient-banner-shadow);
+    border-radius: 50%;
+}
+
+.description{
+    display: flex;
+    gap: 32px;
+}
+
+.description__buttons{
+    display: flex;
+    gap: 24px;
+}
+
+.description__button-oil{
+    width: 246px;
+}
+
+.description__button-filter{
+    width: 226px;
+}
+
+.conditions__list{
+    padding: 0;
+    margin: 8px 0 8px 0;
+}
+
+.conditions__list-item{
+    display: flex;
+    gap: 3px;
+}
+
+.conditions__list-item::before{
+    display: block;
+    margin-bottom: 8px;
+    content: url('../images/icon-check.svg'); 
+    width: 24px;
+    height: 24px;
+}
+
+.info{
+    background: var(--gradient-info-bg);
+    font-family: "Roboto";
+    border-radius: 16px;
+    display: flex;
+    gap: 16px;
+}
+
+.info__title{
+    color: var(--color-info-text);
+    margin-bottom: 24px;
+}
+
+.info__text{
+    padding: 32px 16px 32px 32px;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.info__list{
+    padding: 0;
+    margin: 0;
+}
+
+.info__list-item{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.info__list-item::before{
+    display: block;
+    content: url('../images/icon-check-red.svg');
+    width: 16px;
+    height: 16px;
+}
+
+.info__list-item:not(:last-child){  
+    margin-bottom: 8px;
+}
+
+.assistance__content{
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.assistance__button{
+    width: 227px;
+}
+
+.contacts{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 48px;
+    margin-bottom: 16px;
+}
+
+.contacts__button-phone{
+    width: 165.11px;
+    display: flex;
+    gap: 12px;
+}
+
+.contacts__button-adress{
+    width: 246px;
+}
+
+
+
+
+.heading-1 {
+    font-family: "Montserrat Black";
+    font-size: 48px;
+    color: var(--color-secondary);
+}
+
+.heading-2 {
+    font-family: "Open Sans Bold";
+    font-size: 32px;
+    color: var(--color-title);
+    line-height: 150%;
+}
+
+.heading-3 {
+    font-family: "Roboto Black";
+    font-size: 24px;
+    line-height: 28px;
+}
+
+.open-sans-bold{
+    font-family: "Open Sans Bold";
+}
+
+.roboto-bold{
+    font-family: "Roboto Bold";
+}

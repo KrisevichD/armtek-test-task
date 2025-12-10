@@ -1,0 +1,55 @@
+@font-face {
+	font-family: 'Open Sans'; 
+	src: url(/fonts/OpenSans-Regular.ttf); 
+}
+
+@font-face {
+	font-family: 'Open Sans Bold'; 
+	src: url(/fonts/OpenSans-Bold.ttf); 
+}
+
+@font-face {
+	font-family: 'Montserrat Black'; 
+	src: url(/fonts/Montserrat-Black.ttf); 
+}
+
+@font-face {
+	font-family: 'Montserrat Bold'; 
+	src: url(/fonts/Montserrat-Bold.ttf); 
+}
+
+@font-face {
+	font-family: 'Montserrat ExtraBold'; 
+	src: url(/fonts/Montserrat-ExtraBold.ttf); 
+}
+
+@font-face {
+	font-family: 'Roboto'; 
+	src: url(/fonts/Roboto-Regular.ttf); 
+}
+
+@font-face {
+	font-family: 'Roboto Black'; 
+	src: url(/fonts/Roboto-Black.ttf); 
+}
+
+@font-face {
+	font-family: 'Roboto Bold'; 
+	src: url(/fonts/Roboto-Bold.ttf); 
+}
+
+:root {
+    --color-primary: #FF6F00;
+    --color-secondary: #FFFFFF;
+    --color-title: #FF690D;
+    --color-text:#30393F;
+	--color-discount-title: #2D4051;
+	--color-discount-text: #FF7810;
+    --color-info-text: rgba(0, 10, 18, 0.87);
+
+    --gradient-banner-shadow: radial-gradient(closest-side,rgba(255, 112, 3, 1) 0%, rgba(255, 167, 37, 0) 100%);
+    --gradient-banner-bg: linear-gradient(97deg,#FAC28F 0%, #FDEBDA 100%);
+    --gradient-banner-title: linear-gradient(101deg, #FF6B00 0%, #FFB930 100%);
+	--gradient-info-bg: linear-gradient(152deg, #D9D9D9, #FFFFFF)
+}
+
